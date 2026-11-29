@@ -1,178 +1,12 @@
 <!DOCTYPE html>
-<html lang="gu">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="description" content="Join Gujarati Trader — free stock market education community on Telegram.">
-<title>GUJARATI TRADER | Official Community</title>
-
-<link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
-
-<style>
-*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
-
-/* Premium glass-panel layout, mobile-first */
-body {
-  min-height: 100vh;
-  min-height: 100dvh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 22px 18px;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  color: #f0fdfa;
-  background:
-    radial-gradient(circle at 15% 8%, rgba(255, 153, 51, 0.12) 0%, transparent 40%),
-    radial-gradient(circle at 85% 92%, rgba(13, 148, 136, 0.15) 0%, transparent 45%),
-    #241408;
-}
-
-.wrapper { width: 100%; max-width: 420px; }
-
-/* Glass card with layered borders for a premium feel */
-.card {
-  position: relative;
-  background: linear-gradient(160deg, rgba(255,255,255,0.04) 0%, rgba(255,255,255,0.01) 100%);
-  backdrop-filter: blur(0px);
-  border: 1px solid rgba(255, 153, 51, 0.22);
-  border-radius: 24px;
-  padding: 28px 22px 24px;
-  text-align: center;
-  box-shadow: 0 30px 70px rgba(0,0,0,0.55), inset 0 1px 0 rgba(255,255,255,0.06);
-}
-.card::before {
-  content: "";
-  position: absolute;
-  top: 0; left: 20px; right: 20px;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(212,175,55,0.6), transparent);
-}
-
-/* Ringed avatar - gold/teal duotone ring */
-.avatar-ring {
-  width: 96px;
-  height: 96px;
-  margin: 0 auto 16px;
-  border-radius: 50%;
-  padding: 3px;
-  background: conic-gradient(from 180deg, #FF9933, #0D9488, #FF9933);
-}
-.avatar-ring .inner {
-  width: 100%; height: 100%;
-  border-radius: 50%;
-  padding: 3px;
-  background: #241408;
-}
-.avatar-ring img {
-  width: 100%; height: 100%;
-  border-radius: 50%;
-  object-fit: cover;
-  display: block;
-  background: #0a201c;
-}
-
-.eyebrow {
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  color: #FF9933;
-  margin-bottom: 6px;
-}
-h1 {
-  font-size: 22px;
-  font-weight: 900;
-  letter-spacing: -0.3px;
-  color: #ffffff;
-  margin-bottom: 5px;
-}
-.subtitle { font-size: 12.5px; color: #f0c99a; margin-bottom: 20px; }
-
-/* Premium divider-stat row with vertical rules */
-.stat-row {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin-bottom: 22px;
-  padding: 14px 0;
-  border-top: 1px solid rgba(255, 153, 51, 0.15);
-  border-bottom: 1px solid rgba(255, 153, 51, 0.15);
-}
-.stat-row .s { flex: 1; text-align: center; }
-.stat-row .s strong { display: block; font-size: 16px; font-weight: 900; color: #FF9933; }
-.stat-row .s span { font-size: 9.5px; color: #9adecc; }
-.stat-row .divider { width: 1px; height: 28px; background: rgba(255, 153, 51, 0.2); }
-
-.checklist { display: flex; flex-direction: column; gap: 11px; text-align: left; margin-bottom: 22px; }
-.check-item { display: flex; align-items: flex-start; gap: 9px; font-size: 12.5px; color: #fbe8d0; }
-.check-item i { color: #FF9933; font-size: 12px; margin-top: 2px; flex-shrink: 0; }
-
-/* Premium CTA - dual-tone with divider seam */
-.cta-btn {
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: flex-start;
-  gap: 14px;
-  width: 100%;
-  padding: 17px 20px;
-  border-radius: 18px;
-  background: linear-gradient(90deg, #FF9933 0%, #FF9933 38%, #0088CC 38%, #0088CC 100%);
-  color: #ffffff;
-  text-decoration: none;
-  letter-spacing: 0.2px;
-  box-shadow: 0 18px 40px rgba(0,0,0,0.4), inset 0 1px 0 rgba(255,255,255,0.3);
-  border: 1px solid rgba(255,255,255,0.15);
-  transition: transform 0.15s ease, filter 0.2s ease;
-  cursor: pointer;
-  margin-bottom: 4px;
-  overflow: hidden;
-  min-height: 64px;
-}
-.cta-btn::before {
-  content: "";
-  position: absolute;
-  top: 0; left: 0; right: 0;
-  height: 50%;
-  background: linear-gradient(180deg, rgba(255,255,255,0.2) 0%, rgba(255,255,255,0) 100%);
-  pointer-events: none;
-}
-.cta-btn:active { transform: scale(0.97); }
-.cta-btn:hover { filter: brightness(1.06); }
-
-.cta-icon-badge {
-  position: relative;
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  background: rgba(0,0,0,0.18);
-  border: 1px solid rgba(255,255,255,0.25);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-  color: #0A0805;
-}
-.cta-icon-badge i { font-size: 18px; }
-
-.cta-text-wrap { position: relative; text-align: left; }
-.cta-text-wrap .main-txt { display: block; font-size: 14.5px; font-weight: 900; line-height: 1.25; color: #0A0805; }
-.cta-text-wrap .sub-txt { display: block; font-size: 10px; font-weight: 600; color: rgba(10,8,5,0.65); margin-top: 2px; }
-
-.disclaimer {
-  margin-top: 18px;
-  font-size: 9.5px;
-  line-height: 1.65;
-  color: #1a4a40;
-  text-align: center;
-  padding: 14px 4px 0;
-  border-top: 1px solid rgba(255,255,255,0.06);
-}
-</style>
-
-</head>
-<body>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Learn with Trader Gautam Jha</title>
+<meta name="description" content="Join Trader Gautam Jha's free Telegram trading community. Daily market insights, strategies & live trade ideas.">
+<link rel="preconnect" href="https://connect.facebook.net">
+<link rel="dns-prefetch" href="https://www.facebook.com">
 
 <!-- Meta Pixel Code -->
 <script>
@@ -184,79 +18,345 @@ n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1360180442896241');
+fbq('init', '1198410042524967');
 fbq('track', 'PageView');
 </script>
 <noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1360180442896241&ev=PageView&noscript=1"
+src="https://www.facebook.com/tr?id=1198410042524967&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
 
-<div class="wrapper">
-  <div class="card">
+<style>
+  :root{
+    --gold:#d4af37;
+    --gold-light:#f4e5b2;
+    --dark:#0b0d12;
+    --dark2:#12151c;
+    --card:#161a22;
+    --text:#f2f2f2;
+    --muted:#a9adb8;
+    --green:#25D366;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+  html,body{
+    background:var(--dark);
+    color:var(--text);
+    font-family:'Segoe UI',Roboto,-apple-system,BlinkMacSystemFont,sans-serif;
+    overflow-x:hidden;
+    scroll-behavior:smooth;
+  }
+  body{
+    background:
+      radial-gradient(circle at 20% 0%, rgba(212,175,55,0.12), transparent 45%),
+      radial-gradient(circle at 90% 20%, rgba(212,175,55,0.08), transparent 40%),
+      var(--dark);
+    min-height:100vh;
+  }
+  .wrap{max-width:520px;margin:0 auto;padding:0 18px 40px;position:relative;}
 
-    <div class="avatar-ring">
-      <div class="inner">
-        <img src="gj.jpg" alt="Profile Image" width="96" height="96" decoding="async" fetchpriority="high">
-      </div>
-    </div>
+  /* Top bar */
+  .topbar{
+    display:flex;align-items:center;justify-content:center;gap:10px;
+    padding:14px 0 10px;
+  }
+  .topbar .live-dot{width:8px;height:8px;border-radius:50%;background:var(--green);
+    box-shadow:0 0 0 0 rgba(37,211,102,.6);animation:pulse 1.6s infinite;}
+  @keyframes pulse{
+    0%{box-shadow:0 0 0 0 rgba(37,211,102,.55);}
+    70%{box-shadow:0 0 0 8px rgba(37,211,102,0);}
+    100%{box-shadow:0 0 0 0 rgba(37,211,102,0);}
+  }
+  .topbar span{font-size:12.5px;color:var(--muted);letter-spacing:.3px;}
 
-    <div class="eyebrow">Verified Educational Community</div>
-    <h1>GUJARATI TRADER</h1>
-    <p class="subtitle">શેર બજાર &amp; Financial Trading Education</p>
+  /* Hero */
+  .hero{text-align:center;padding:10px 0 6px;animation:fadeUp .7s ease both;}
+  .logo-ring{
+    width:132px;height:132px;border-radius:50%;margin:0 auto 16px;
+    padding:4px;
+    background:conic-gradient(from 0deg, var(--gold), #fff6d8, var(--gold), #7a5c17, var(--gold));
+    animation:spin 6s linear infinite;
+  }
+  .logo-ring img{
+    width:100%;height:100%;border-radius:50%;object-fit:cover;
+    border:3px solid var(--dark);display:block;background:#222;
+  }
+  @keyframes spin{to{transform:rotate(360deg);}}
 
-    <div class="stat-row">
-      <div class="s"><strong>100%</strong><span>શરૂઆત</span></div>
-      <div class="divider"></div>
-      <div class="s"><strong>દરરોજ</strong><span>Updates</span></div>
-      <div class="divider"></div>
-      <div class="s"><strong>મફત</strong><span>Access</span></div>
-    </div>
+  .badge-verified{
+    display:inline-flex;align-items:center;gap:5px;
+    background:rgba(212,175,55,.12);border:1px solid rgba(212,175,55,.4);
+    color:var(--gold-light);font-size:11.5px;font-weight:600;
+    padding:5px 12px;border-radius:20px;margin-bottom:12px;letter-spacing:.3px;
+  }
 
-    <div class="checklist">
-      <div class="check-item"><i class="fas fa-check-circle"></i> દરરોજ Market Updates અને Insights</div>
-      <div class="check-item"><i class="fas fa-check-circle"></i> મફત Educational Content</div>
-      <div class="check-item"><i class="fas fa-check-circle"></i> સરળ સમજૂતી શરૂઆત માટે</div>
-      <div class="check-item"><i class="fas fa-check-circle"></i> સંપૂર્ણ Community Support</div>
-    </div>
+  h1{
+    font-size:26px;line-height:1.28;font-weight:800;
+    background:linear-gradient(90deg,#fff, var(--gold-light) 60%, var(--gold));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    margin-bottom:8px;
+  }
+  h1 span{display:block;font-size:15px;font-weight:500;color:var(--muted);
+    -webkit-text-fill-color:var(--muted);margin-top:6px;}
 
-    <a class="cta-btn" id="telegramBtn" href="https://t.me/+JnwHNxv2eqFhYzFl" rel="noopener noreferrer">
-      <span class="cta-icon-badge"><i class="fab fa-telegram-plane"></i></span>
-      <span class="cta-text-wrap">
-        <span class="main-txt">Join Free Telegram Community</span>
-        <span class="sub-txt">Instant access • 100% free</span>
-      </span>
-    </a>
+  .stats-row{
+    display:flex;justify-content:center;gap:10px;margin:18px 0 6px;flex-wrap:wrap;
+  }
+  .stat{
+    background:var(--card);border:1px solid rgba(255,255,255,.06);
+    border-radius:12px;padding:10px 14px;min-width:88px;text-align:center;
+  }
+  .stat b{display:block;font-size:17px;color:var(--gold-light);}
+  .stat span{font-size:10.5px;color:var(--muted);}
 
-    <div class="disclaimer">
-      <strong>Disclaimer:</strong> આ platform ફક્ત educational અને informational હેતુઓ માટે છે. અમે કોઈ financial advice આપતા નથી અને નફાની કોઈ ગેરંટી નથી. Stock market investments carry risk — રોકાણ કરતા પહેલા તમારું પોતાનું research કરો.
-    </div>
+  /* CTA block */
+  .cta-block{margin:22px 0 10px;position:sticky;bottom:14px;z-index:20;}
 
-    <div style="text-align:center; margin-top: 16px;">
-      <a href="https://t.me/srsagency" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:6px 14px; border-radius:20px; background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.12); color:#9adecc; font-size:10px; font-weight:600; text-decoration:none; letter-spacing:0.3px;">
-        Ads By SRS ADS
-      </a>
-    </div>
+  /* ===== Colorful highlighted Telegram button ===== */
+  .cta-btn{
+    position:relative;overflow:hidden;
+    display:flex;align-items:center;justify-content:center;gap:10px;
+    width:100%;padding:19px 18px;border:none;border-radius:18px;cursor:pointer;
+    text-decoration:none;color:#fff;font-size:18.5px;font-weight:900;letter-spacing:.3px;
+    text-shadow:0 1px 3px rgba(0,0,0,.45);
+    background:linear-gradient(110deg,#00c6ff,#0072ff,#7b2ff7,#ff2d95,#ff9a00,#25D366,#00c6ff);
+    background-size:300% 100%;
+    box-shadow:0 10px 30px rgba(255,45,149,.35),0 0 0 2px rgba(255,255,255,.35) inset;
+    animation:btnFlow 5s linear infinite, btnPulse 1.5s ease-in-out infinite;
+    transition:transform .15s ease;
+  }
+  .cta-btn:active{transform:scale(.96);}
+  .cta-btn::before{
+    content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;
+    background:linear-gradient(100deg,transparent,rgba(255,255,255,.65),transparent);
+    transform:skewX(-20deg);animation:btnShine 2.6s ease-in-out infinite;
+  }
+  .cta-btn svg{width:26px;height:26px;flex-shrink:0;position:relative;}
+  .cta-txt{position:relative;}
+  .cta-arrow{position:relative;font-size:22px;animation:btnArrow .9s ease-in-out infinite;}
+  .cta-free{
+    position:absolute;top:-1px;right:12px;background:#fff;color:#e11d74;
+    font-size:10px;font-weight:900;padding:3px 9px;border-radius:0 0 9px 9px;
+    text-shadow:none;letter-spacing:.6px;
+  }
+  @keyframes btnFlow{to{background-position:300% 0;}}
+  @keyframes btnPulse{
+    0%,100%{transform:scale(1);box-shadow:0 10px 30px rgba(255,45,149,.35),0 0 0 0 rgba(255,255,255,.5);}
+    50%{transform:scale(1.035);box-shadow:0 14px 42px rgba(0,198,255,.6),0 0 0 10px rgba(255,255,255,0);}
+  }
+  @keyframes btnShine{0%{left:-80%;}60%,100%{left:140%;}}
+  @keyframes btnArrow{0%,100%{transform:translateX(0);}50%{transform:translateX(7px);}}
+  @media (prefers-reduced-motion:reduce){.cta-btn,.cta-btn::before,.cta-arrow{animation:none;}}
 
+  .inapp-notice{
+    background:rgba(255,193,7,.12);border:1px solid rgba(255,193,7,.4);
+    color:#ffe9a8;font-size:12px;line-height:1.5;border-radius:12px;
+    padding:10px 12px;margin:14px 0;text-align:center;
+  }
+  .cta-sub{text-align:center;font-size:11.5px;color:var(--muted);margin-top:12px;}
+  .cta-sub b{color:var(--gold-light);}
+
+  /* Sections */
+  .section-title{
+    font-size:13px;text-transform:uppercase;letter-spacing:1.2px;
+    color:var(--gold);font-weight:700;margin:30px 0 14px;text-align:center;
+  }
+  .feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+  .feature{
+    background:var(--card);border:1px solid rgba(255,255,255,.06);
+    border-radius:14px;padding:16px 14px;text-align:left;
+  }
+  .feature .ic{font-size:22px;margin-bottom:8px;display:block;}
+  .feature h3{font-size:13.5px;font-weight:700;margin-bottom:4px;color:#fff;}
+  .feature p{font-size:11.5px;color:var(--muted);line-height:1.4;}
+
+  .testi{
+    background:var(--card);border:1px solid rgba(255,255,255,.06);
+    border-radius:14px;padding:16px;margin-bottom:12px;
+  }
+  .testi .stars{color:var(--gold);font-size:13px;margin-bottom:6px;}
+  .testi p{font-size:13px;color:#dcdcdc;line-height:1.5;margin-bottom:8px;}
+  .testi .name{font-size:11.5px;color:var(--muted);font-weight:600;}
+
+  .countdown-strip{
+    display:flex;align-items:center;justify-content:center;gap:8px;
+    background:rgba(212,175,55,.08);border:1px solid rgba(212,175,55,.3);
+    border-radius:12px;padding:10px;margin:18px 0;font-size:12.5px;color:var(--gold-light);
+  }
+
+  footer{text-align:center;margin-top:34px;padding-top:18px;border-top:1px solid rgba(255,255,255,.06);}
+  footer p{font-size:11px;color:#5c6270;line-height:1.6;}
+  footer a{color:var(--gold);text-decoration:none;font-weight:600;}
+
+  @keyframes fadeUp{from{opacity:0;transform:translateY(14px);}to{opacity:1;transform:translateY(0);}}
+  .fadein{animation:fadeUp .6s ease both;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topbar"><div class="live-dot"></div><span>247 traders joined in the last 24 hours</span></div>
+
+  <div class="hero">
+    <!-- LOGO: file ko isi folder me "logo.jpeg" naam se rakhein (compressed, 15KB se kam) -->
+    <div class="logo-ring"><img src="logo.jpeg" width="124" height="124" fetchpriority="high" alt="Trader Gautam Jha"></div>
+    <div class="badge-verified">✔ Verified Market Educator</div>
+    <h1>Learn with Trader Gautam Jha
+      <span>Free daily market analysis, trade setups &amp; strategy sessions — straight to your Telegram.</span>
+    </h1>
   </div>
+
+  <!-- Button upar rakha gaya hai taaki bina scroll kiye dikhe -->
+  <div id="inAppNotice" class="inapp-notice" style="display:none;">
+    ⚠️ You're inside an app browser. For Telegram to open properly, tap <b><span id="inAppMenuHint">⋮</span></b> above and choose <b>"Open in Browser"</b>, then tap Join again.
+  </div>
+
+  <div class="cta-block">
+    <a class="cta-btn" id="joinBtn" href="https://t.me/+Kt18WAImTV83NDVl" rel="noopener">
+      <span class="cta-free">FREE</span>
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9.99 15.5l-.35 4.93c.5 0 .72-.22.98-.47l2.35-2.24 4.87 3.57c.9.5 1.53.24 1.77-.83L23 4.2c.32-1.28-.46-1.79-1.33-1.47L1.1 10.42c-1.25.5-1.23 1.2-.22 1.5l5.63 1.76L19.9 6.5c.6-.4 1.15-.18.7.24z"/></svg>
+      <span class="cta-txt">Join Free on Telegram</span>
+      <span class="cta-arrow">➜</span>
+    </a>
+    <p class="cta-sub">👆 Tap to join <b>instantly</b> — no signup, no cost</p>
+  </div>
+
+  <div class="stats-row fadein">
+    <div class="stat"><b>50K+</b><span>Community</span></div>
+    <div class="stat"><b>Daily</b><span>Market Calls</span></div>
+    <div class="stat"><b>100%</b><span>Free to Join</span></div>
+  </div>
+
+  <div class="countdown-strip">⚡ Limited seats opening this week for new members</div>
+
+  <div class="section-title">Why Traders Follow Gautam</div>
+  <div class="feature-grid">
+    <div class="feature"><span class="ic">📊</span><h3>Daily Market Calls</h3><p>Clear, timely setups shared every trading day.</p></div>
+    <div class="feature"><span class="ic">🎯</span><h3>Risk-First Approach</h3><p>Strategy explained with entry, target &amp; stop-loss logic.</p></div>
+    <div class="feature"><span class="ic">📚</span><h3>Learn the "Why"</h3><p>Not just tips — understand the reasoning behind every call.</p></div>
+    <div class="feature"><span class="ic">🔒</span><h3>100% Free Access</h3><p>No hidden fees. Just join and start learning today.</p></div>
+  </div>
+
+  <div class="section-title">What Members Say</div>
+  <div class="testi fadein"><div class="stars">★★★★★</div><p>Genuinely helped me understand how to read the market instead of blindly following calls.</p><div class="name">— Rohit S., Member</div></div>
+  <div class="testi fadein"><div class="stars">★★★★★</div><p>Consistent, clear and honest updates every single day. Highly recommend joining.</p><div class="name">— Priya K., Member</div></div>
+
+  <div class="cta-block" style="position:static;">
+    <a class="cta-btn" id="joinBtn2" href="https://t.me/+Kt18WAImTV83NDVl" rel="noopener">
+      <span class="cta-free">FREE</span>
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9.99 15.5l-.35 4.93c.5 0 .72-.22.98-.47l2.35-2.24 4.87 3.57c.9.5 1.53.24 1.77-.83L23 4.2c.32-1.28-.46-1.79-1.33-1.47L1.1 10.42c-1.25.5-1.23 1.2-.22 1.5l5.63 1.76L19.9 6.5c.6-.4 1.15-.18.7.24z"/></svg>
+      <span class="cta-txt">Join Trader Gautam Jha Now</span>
+      <span class="cta-arrow">➜</span>
+    </a>
+    <p class="cta-sub">🔥 Join <b>50,000+</b> traders learning for free</p>
+  </div>
+
+  <footer>
+    <p>This channel is for educational purposes only. Not SEBI-registered investment advice. Trading involves risk — please do your own research.</p>
+    <p style="margin-top:10px;">Ad by: <a href="https://t.me/srsagency" target="_blank" rel="noopener">SRS Marketing Agency</a></p>
+  </footer>
 </div>
 
 <script>
-(function() {
-  const telegramLink = "https://t.me/+JnwHNxv2eqFhYzFl";
-  const telegramBtn = document.getElementById("telegramBtn");
+(function(){
+  var INVITE = "Kt18WAImTV83NDVl";                  // sirf yahin invite code badalna hai
+  var TELEGRAM_LINK = "https://t.me/+" + INVITE;
+  var MIN_DWELL_MS = 2000;                           // kam se kam itna visible time (2 sec)
+  var DEDUP_KEY = "gautamjha_lead_sent";
+  var DEVICE_KEY = "gautamjha_lead_device";
+  var DEVICE_COOLDOWN_MS = 12 * 60 * 60 * 1000;
 
-  telegramBtn.addEventListener("click", function(e) {
-    e.preventDefault();
-    if (window.fbq) {
-      fbq('track', 'Subscribe', { content_name: 'Telegram Community', button_click: true }, { eventID: 'telegram_subscribe_' + Date.now() });
+  // ---- Dwell time: sirf tab count hota hai jab page screen par visible ho ----
+  var visibleMs = 0, lastTick = Date.now();
+  setInterval(function(){
+    var n = Date.now();
+    if (document.visibilityState === "visible") visibleMs += Math.min(n - lastTick, 500);
+    lastTick = n;
+  }, 250);
+
+  // ---- Asli press detect (script se bheje gaye synthetic events trusted nahi hote) ----
+  var pressedAt = 0, lastClickAt = 0;
+  function markPress(e){ if (e.isTrusted) pressedAt = Date.now(); }
+
+  function looksAutomated(){
+    try {
+      if (navigator.webdriver) return true;
+      var ua = navigator.userAgent || "";
+      if (/HeadlessChrome|PhantomJS|SlimerJS|Selenium|puppeteer|playwright|bot|crawler|spider/i.test(ua)) return true;
+      if (window.callPhantom || window._phantom || window.__nightmare) return true;
+      if (navigator.languages && navigator.languages.length === 0) return true;
+    } catch(e){}
+    return false;
+  }
+
+  function sentThisSession(){ try { return sessionStorage.getItem(DEDUP_KEY) === "1"; } catch(e){ return false; } }
+  function sentFromDevice(){
+    try {
+      var last = parseInt(localStorage.getItem(DEVICE_KEY) || "0", 10);
+      return last && (Date.now() - last) < DEVICE_COOLDOWN_MS;
+    } catch(e){ return false; }
+  }
+  function markSent(){
+    try { sessionStorage.setItem(DEDUP_KEY, "1"); } catch(e){}
+    try { localStorage.setItem(DEVICE_KEY, String(Date.now())); } catch(e){}
+  }
+
+  function trackLead(){
+    if (typeof fbq === "function") {
+      fbq('track', 'Lead', { content_name: 'Learn with Trader Gautam Jha', content_category: 'Telegram Join' });
     }
-    setTimeout(() => {
-      window.location.href = telegramLink;
-    }, 200);
+  }
+  function trackFiltered(reason){
+    // Sirf diagnostics ke liye: Events Manager me dikhega kitne clicks kyun filter hue
+    if (typeof fbq === "function") fbq('trackCustom', 'FilteredClick', { reason: reason });
+  }
+
+  // Redirect KABHI block ya delay nahi hota. Sirf Lead pixel filter hota hai.
+  function handleJoin(e){
+    if (e.isTrusted === false) { e.preventDefault(); return; }
+    var now = Date.now(), reason = "";
+    if (looksAutomated()) reason = "automated";
+    else if (sentThisSession() || sentFromDevice()) reason = "duplicate";
+    else if (lastClickAt && (now - lastClickAt) < 400) reason = "rapid_click";
+    else if (!pressedAt || (now - pressedAt) > 5000) reason = "no_real_press";
+    else if (visibleMs < MIN_DWELL_MS) reason = "low_dwell";
+    lastClickAt = now;
+
+    if (reason) { trackFiltered(reason); return; }
+    markSent();
+    trackLead();
+    // no preventDefault, no setTimeout: native href navigation chalta rahe
+  }
+
+  var btns = [document.getElementById("joinBtn"), document.getElementById("joinBtn2")];
+  btns.forEach(function(b){
+    if (!b) return;
+    ["pointerdown","touchstart","mousedown"].forEach(function(t){ b.addEventListener(t, markPress, {passive:true}); });
+    b.addEventListener("keydown", function(e){ if (e.key === "Enter" || e.key === " ") markPress(e); });
+    b.addEventListener("click", handleJoin);
   });
+
+  // ---- In-app browser (Facebook/Instagram) ----
+  var ua = navigator.userAgent || "";
+  var isAndroid = /Android/i.test(ua);
+  var isIOS = /iPhone|iPad|iPod/i.test(ua);
+  var isInApp = /FBAN|FBAV|FB_IAB|Instagram|Line\//i.test(ua);
+
+  if (isInApp) {
+    var notice = document.getElementById("inAppNotice");
+    if (notice) {
+      if (isIOS) document.getElementById("inAppMenuHint").textContent = "•••";
+      notice.style.display = "block";
+    }
+    if (isAndroid) {
+      // Telegram app seedha khulega (SAHI invite code ke saath);
+      // app na ho to normal t.me link par fallback
+      var intentLink = "intent://join?invite=" + INVITE +
+        "#Intent;scheme=tg;package=org.telegram.messenger;" +
+        "S.browser_fallback_url=" + encodeURIComponent(TELEGRAM_LINK) + ";end";
+      btns.forEach(function(b){ if (b) b.setAttribute("href", intentLink); });
+    }
+  }
 })();
 </script>
-
 </body>
 </html>
